@@ -2,7 +2,7 @@
 =============================================================================
 Project: AirQuality Intelligence — AQI Prediction Using Environmental Data
 TNS Training Program Project
-Author: Student Submission
+Author: Mohammed Abdul Rehman
 =============================================================================
 This script implements an end-to-end, intermediate-level Machine Learning pipeline:
   Step 1: Load Dataset (inspect dimensions, missing values, datatypes)

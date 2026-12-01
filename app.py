@@ -2,7 +2,7 @@
 =============================================================================
 Project: AirQuality Intelligence — Streamlit Web Demonstration
 TNS Training Program Project
-Author: Mohammed Abdul Aziz
+Author: Mohammed Abdul Rehman
 =============================================================================
 This interactive web app allows judges to:
   1. View high-level dataset & model performance KPIs (Dashboard)
